@@ -1,0 +1,82 @@
+
+/* GENERAL */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* HERO SECTION */
+.hero {
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    ),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+
+    background-size: cover;
+    background-position: center;
+    padding: 120px 15px;
+}
+
+
+/* PLANS */
+.card {
+    border-radius: 12px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+
+/* TIMETABLE */
+.gym-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    background-color: white;
+}
+
+.gym-table th,
+.gym-table td {
+    border: 1px solid #ccc;
+    padding: 10px 4px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.gym-table th {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.gym-table td {
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 400px) {
+
+    .hero {
+        padding: 80px 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .gym-table th,
+    .gym-table td {
+        font-size: 11px;
+        padding: 8px 2px;
+    }
+
+}

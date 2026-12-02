@@ -1,0 +1,22 @@
+h1, h2 {
+    font-family: Georgia, serif;
+    text-decoration: underline;
+}
+
+/* Descendant selector */
+footer p {
+    background-color: lightblue;
+    color: darkred;
+    padding: 12px;
+    border: 2px solid navy;
+}
+.pass {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 220px;
+    min-height: 180px;
+    padding: 16px;
+    border: 2px solid #FF5733;
+    margin: 12px;
+    vertical-align: top;
+}

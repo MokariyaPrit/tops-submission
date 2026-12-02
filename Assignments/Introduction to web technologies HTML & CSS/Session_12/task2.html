@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>StayNest - PG Finder</title>
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+        <link href="custom.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- Header -->
+    <div class="container-fluid bg-primary text-white p-4 text-center">
+        <h1 class="display-5 fw-bold">StayNest - PG Finder</h1>
+    </div>
+<!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+    <a class="navbar-brand" href="#">StayNest</a>
+    <button class="navbar-toggler" data-bs-target="#navbarMenu" data-bs-toggle="collapse" type="button">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarMenu">
+    <ul class="navbar-nav ms-auto gap-3">
+    <li class="nav-item">
+    <a class="nav-link active" href="task2.html">Home</a>
+    </li>
+
+    <li class="nav-item">
+    <a class="nav-link active" href="listing.html">Listings</a>
+    </li>
+    
+    <li class="nav-item">
+    <a class="nav-link" href="#contact">Contact</a>
+    </li>
+    
+    </ul>
+    </div>
+    </div>
+    </nav>
+    <!-- Introduction -->
+    <div class="container mt-4">
+    <h1 class="display-5 fw-bold text-primary">Welcome to StayNest</h1>
+    <p class="lead text-secondary">
+                StayNest helps students and working professionals find
+                comfortable and affordable PG accommodations near their
+                colleges and workplaces. Explore different rooms, compare
+                prices, and find your perfect place to stay.
+            </p>
+    <!-- Filters and Listings -->
+    <div class="row mt-4">
+    <!-- Filter Column -->
+    <div class="col-md-3 border rounded p-3">
+    <h3>Filters</h3>
+    <label class="form-label">City</label>
+    <select class="form-select mb-3">
+    <option>Select City</option>
+    <option>Ahmedabad</option>
+    <option>Surat</option>
+    <option>Rajkot</option>
+    <option>Vadodara</option>
+    </select>
+    <label class="form-label">Rent Range</label>
+    <select class="form-select mb-3">
+    <option>Select Rent</option>
+    <option>Below 5000</option>
+    <option>5000 - 8000</option>
+    <option>8000 - 12000</option>
+    <option>Above 12000</option>
+    </select>
+    <label class="form-label">Gender</label>
+    <select class="form-select mb-3">
+    <option>Select Gender</option>
+    <option>Boys</option>
+    <option>Girls</option>
+    <option>Any</option>
+    </select>
+    <label class="form-label">Sharing</label>
+    <select class="form-select">
+    <option>Select Sharing</option>
+    <option>Single Sharing</option>
+    <option>Double Sharing</option>
+    <option>Triple Sharing</option>
+    </select>
+    </div>
+    <!-- Listings Column -->
+    <div class="col-md-9">
+    <h3 class="fw-bold text-primary text-center" id="listings">
+                        Available PG Listings
+                    </h3>
+    <!-- Carousel -->
+    <div class="carousel slide mt-3 mb-3" data-bs-ride="carousel" id="pgCarousel">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+    <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#pgCarousel" type="button">
+    </button>
+    <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#pgCarousel" type="button">
+    </button>
+    <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#pgCarousel" type="button">
+    </button>
+    </div>
+    <!-- Carousel Slides -->
+    <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+    <img alt="Comfortable PG Room" class="d-block w-100 carousel-img" src="slide1.jpg"/>
+    <div class="carousel-caption">
+    <h5>Comfortable PG Rooms</h5>
+    <p>Find your perfect place to stay.</p>
+    </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+    <img alt="Affordable Accommodation" class="d-block w-100 carousel-img" src="slide2.jpg"/>
+    <div class="carousel-caption">
+    <h5>Affordable Accommodation</h5>
+    <p>Quality rooms at affordable prices.</p>
+    </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+    <img alt="PG Building" class="d-block w-100 carousel-img" src="slide3.jpg"/>
+    <div class="carousel-caption">
+    <h5>Find Your Dream Stay</h5>
+    <p>Explore PG accommodations near you.</p>
+    </div>
+    </div>
+    </div>
+    <!-- Why Choose Us Section -->
+    <section class="container my-5">
+
+        <h2 class="text-center text-primary fw-bold mb-4">
+            Why Choose Us
+        </h2>
+
+        <div class="row g-4 text-center">
+
+            <!-- Feature 1 -->
+            <div class="col-12 col-md-4">
+                <h3>Verified Owners</h3>
+                <p>
+                    Connect with trusted PG owners.
+                    Find a safe and reliable place to stay.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="col-12 col-md-4">
+                <h3>Meals Included</h3>
+                <p>
+                    Enjoy meals as part of your stay.
+                    Make everyday living more convenient.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="col-12 col-md-4">
+                <h3>Near Bus Stop</h3>
+                <p>
+                    Choose accommodation near bus stops.
+                    Make your daily commute easier.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- Previous Button -->
+    <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#pgCarousel" type="button">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+    </button>
+    <!-- Next Button -->
+    <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#pgCarousel" type="button">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    <!-- PG Cards -->
+
+    <!-- Enquiry Form -->
+    <div class="mt-5 mb-4 p-4 border rounded">
+    <h3 class="fw-bold text-primary">Enquiry Form</h3>
+    <p>Interested in a PG? Send us your enquiry.</p>
+    <form>
+    <!-- Name -->
+    <div class="mb-3">
+    <label class="form-label">Full Name</label>
+    <input class="form-control" placeholder="Enter your name" required="" type="text"/>
+    </div>
+    <!-- Email -->
+    <div class="mb-3">
+    <label class="form-label">Email Address</label>
+    <input class="form-control" placeholder="Enter your email" required="" type="email"/>
+    </div>
+    <!-- City -->
+    <div class="mb-3">
+    <label class="form-label">Select City</label>
+    <select class="form-select" required="">
+    <option value="">Choose City</option>
+    <option>Ahmedabad</option>
+    <option>Surat</option>
+    <option>Rajkot</option>
+    <option>Vadodara</option>
+    </select>
+    </div>
+    <!-- Checkbox -->
+    <div class="form-check mb-3">
+    <input class="form-check-input" id="agree" required="" type="checkbox"/>
+    <label class="form-check-label" for="agree">
+                                    I agree to be contacted
+                                </label>
+    </div>
+    <!-- Submit Button -->
+    <button class="btn btn-primary" type="submit">
+                                Submit Enquiry
+                            </button>
+    </form>
+    </div>
+    </div>
+    </div>
+    <!-- Contact Section -->
+    <div class="container mt-5 mb-4" id="contact">
+    <h3 class="fw-bold text-primary">Contact Us</h3>
+    <p>Email: staynest@gmail.com</p>
+    <p>Phone: 9876543210</p>
+    </div>
+    </div>
+    <!-- Footer -->
+    <footer class="site-footer text-white text-center py-4 mt-5">
+    <div class="container">
+    <div class="row">
+    <!-- About Column -->
+    <div class="col-md-4 mb-3">
+    <h5>About</h5>
+    <p>StayNest PG Finder</p>
+    <p>Find your comfortable stay.</p>
+    </div>
+    <!-- Areas Column -->
+    <div class="col-md-4 mb-3">
+    <h5>Areas</h5>
+    <p>Ahmedabad</p>
+    <p>Maninagar</p>
+    </div>
+    <!-- Contact Column -->
+    <div class="col-md-4 mb-3">
+    <h5>Contact</h5>
+    <p>Email: staynest@gmail.com</p>
+    <p>Phone: +91 98765 43210</p>
+    </div>
+    </div>
+    </div>
+    </footer>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

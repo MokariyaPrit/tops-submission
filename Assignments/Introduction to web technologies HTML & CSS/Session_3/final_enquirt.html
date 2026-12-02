@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Enquiry - Bright Future Tuition Classes</title>
+</head>
+<body>
+
+    <h1>Student Enquiry Form</h1>
+
+    <form method="get" action="">
+
+        <label for="studentName">Student Name:</label>
+        <input type="text" id="studentName" name="studentName"
+               minlength="3" required
+               title="Name must contain at least 3 characters">
+        <br><br>
+
+        <label for="parentEmail">Parent Email:</label>
+        <input type="email" id="parentEmail" name="parentEmail" required>
+        <br><br>
+
+        <label for="parentPhone">Parent Phone:</label>
+        <input type="tel" id="parentPhone" name="parentPhone"
+               pattern="[0-9]{10}" required
+               title="Phone number must contain exactly 10 digits">
+        <br><br>
+
+        <label for="age">Student Age:</label>
+        <input type="number" id="age" name="age"
+               min="5" max="18" required
+               title="Age must be between 5 and 18">
+        <br><br>
+
+        <label for="subject">Choose Subject:</label>
+        <select id="subject" name="subject" required>
+            <option value="">Choose a subject</option>
+            <option value="Mathematics">Mathematics</option>
+            <option value="Science">Science</option>
+            <option value="English">English</option>
+            <option value="Computer">Computer</option>
+            <option value="Social Studies">Social Studies</option>
+        </select>
+        <br><br>
+
+        <p>Select Class Mode:</p>
+
+        <input type="radio" id="online" name="mode" value="Online">
+        <label for="online">Online</label>
+
+        <input type="radio" id="offline" name="mode" value="Offline">
+        <label for="offline">Offline</label>
+        <br><br>
+
+        <label for="message">Your Message:</label>
+        <br>
+        <textarea id="message" name="message"
+                  rows="4" cols="40"></textarea>
+        <br><br>
+
+     
+        <input type="submit" value="Submit Enquiry">
+        <input type="reset" value="Reset Form">
+
+
+    </form>
+
+</body>
+</html>
+
+
+

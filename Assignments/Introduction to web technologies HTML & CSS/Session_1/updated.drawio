@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net" modified="2026-11-19T10:00:00.000Z" agent="ChatGPT" version="24.7.17" type="device" pages="2">
+  <diagram id="browser-flow" name="Browser Flow">
+    <mxGraphModel dx="900" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="a" value="1. Enter Website URL&#xa;User types the website address in the browser." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" vertex="1" parent="1"><mxGeometry x="230" y="40" width="360" height="75" as="geometry"/></mxCell>
+        <mxCell id="b" value="2. Find Server (DNS)&#xa;DNS finds the IP address of the website server." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" vertex="1" parent="1"><mxGeometry x="230" y="190" width="360" height="75" as="geometry"/></mxCell>
+        <mxCell id="c" value="3. Send HTTP Request&#xa;Browser connects to the server and sends a request." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;" vertex="1" parent="1"><mxGeometry x="230" y="340" width="360" height="75" as="geometry"/></mxCell>
+        <mxCell id="d" value="4. Receive HTML and CSS&#xa;Server sends HTML and CSS files. Browser builds the DOM and CSSOM." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;" vertex="1" parent="1"><mxGeometry x="230" y="490" width="360" height="85" as="geometry"/></mxCell>
+        <mxCell id="e" value="5. Display Web Page&#xa;Browser creates the render tree, calculates layout, and paints the page." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;" vertex="1" parent="1"><mxGeometry x="230" y="650" width="360" height="85" as="geometry"/></mxCell>
+        <mxCell id="ab" value="1. URL / domain name" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="a" target="b"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="bc" value="2. Server IP address" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="b" target="c"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="cd" value="3. HTTP request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="c" target="d"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="de" value="4. HTML and CSS files" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="d" target="e"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="front-back" name="Front and Back">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="title" value="Tuition-Class Website: Front-end and Back-end" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="170" y="35" width="760" height="50" as="geometry"/></mxCell>
+        <mxCell id="front" value="Front-end&#xa;&#xa;1. Student registration form&#xa;2. Enquiry form&#xa;3. Course details page&#xa;4. Class timetable&#xa;5. Fee payment page" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=18;fontSize=17;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="90" y="150" width="420" height="430" as="geometry"/></mxCell>
+        <mxCell id="back" value="Back-end&#xa;&#xa;1. Student records&#xa;2. Teacher records&#xa;3. Attendance management&#xa;4. Fee management&#xa;5. Exam results database" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=18;fontSize=17;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="590" y="150" width="420" height="430" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

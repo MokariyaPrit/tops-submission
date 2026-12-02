@@ -1,0 +1,27 @@
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #FFF3E0;
+            color: #333333;
+        }
+        h1{
+            text-align: center;
+            color: #ff5733;
+        }
+        h2{
+           color: rgb(156, 39, 176);
+        }
+        p{
+            font-size: 16px;
+            line-height: 1.5;
+            color: darkblue;
+        }
+        .highlight{
+            color: darkred;
+            font-weight: bold;
+            background-color: #FFD700;
+        }
+        #contact{
+            padding: 15px;
+            background-color: rgb(255, 224, 230);
+        }

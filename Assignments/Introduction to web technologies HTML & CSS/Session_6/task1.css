@@ -1,0 +1,21 @@
+
+/* Group selector */
+h1, h2 {
+    font-family: Georgia, serif;
+    text-decoration: underline;
+}
+
+/* Descendant selector */
+footer p {
+    background-color: lightblue;
+    color: darkred;
+    padding: 12px;
+    border: 2px solid navy;
+}
+
+.pass {
+    width: 220px;
+    padding: 16px;
+    border: 2px solid #FF5733;
+    margin: 12px;
+}

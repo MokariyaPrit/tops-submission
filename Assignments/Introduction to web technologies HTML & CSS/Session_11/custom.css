@@ -1,0 +1,28 @@
+
+/* StayNest PG Brand Colour */
+:root {
+    --pg-brand: #6f42c1;
+}
+
+/* 1. Primary Button Background */
+.btn-primary {
+    background-color: var(--pg-brand);
+    border-color: var(--pg-brand);
+}
+
+/* Button Hover */
+.btn-primary:hover {
+    background-color: #59339d;
+    border-color: #59339d;
+}
+
+/* 2. Card Border Colour and Width */
+.card {
+    border: 2px solid var(--pg-brand);
+}
+
+/* 3. Navbar Brand Font Family */
+.navbar .navbar-brand {
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
