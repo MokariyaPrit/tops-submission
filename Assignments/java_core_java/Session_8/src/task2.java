@@ -1,0 +1,55 @@
+
+public class task2 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		  Book[] books = new Book[6];
+
+	        // Parameterized constructors
+	        books[0] = new Book(101, "Lost Kingdom", "Aarav Sharma", 250, 3);
+
+	        books[1] = new Book(102, "Magic World", "Riya Patel", 450, 2);
+
+	        books[2] = new Book(103, "Dark Forest", "Rahul Mehta", 300, 5);
+
+	        books[3] = new Book(104, "Hidden Treasure", "Neha Joshi", 550, 1);
+
+	        books[4] = new Book(105, "Moonlight Story", "Karan Shah", 150, 4);
+
+	        // Default constructor
+	        books[5] = new Book();
+
+	     // Create second edition using copy constructor
+	     Book secondEdition = new Book(books[0]);
+
+	     // Change only copied object's title and price
+	     secondEdition.title = secondEdition.title + " - 2nd Edition";
+
+	     secondEdition.price = secondEdition.price + 50;
+
+	     // Display original book
+	     System.out.println("===== ORIGINAL BOOK =====");
+
+	     System.out.println("Title: " + books[0].title);
+	     System.out.println("Price: " + books[0].price);
+
+	     // Display copied book
+	     System.out.println("\n===== SECOND EDITION =====");
+
+	     System.out.println("Title: " + secondEdition.title);
+	     System.out.println("Price: " + secondEdition.price);
+	     System.out.println();
+	        // Display all books
+	        for (int i = 0; i < books.length; i++) {
+
+	            System.out.println("Book ID: " + books[i].bookId);
+	            System.out.println("Title: " + books[i].title);
+	            System.out.println("Author: " + books[i].author);
+	            System.out.println("Price: " + books[i].price);
+	            System.out.println("Copies: " + books[i].copiesAvailable);
+
+	            System.out.println("----------------------");
+	        }
+	}
+
+}
