@@ -1,0 +1,9 @@
+Asha Patel,Veg Thali,26,3640
+Riya Shah,Jain Thali,25,3000
+Priya Mehta,Gujarati Thali,30,4500
+Amit Patel,Regular Thali,20,2000
+Neha Shah,Veg Thali,15,1800
+Karan Desai,Special Thali,28,4200
+Pooja Mehta,Special Thali,25,3750
+Rahul Shah,Jain Thali,18,2160
+Pooja Mehta,Special Thali,25,3750
